@@ -1,0 +1,133 @@
+.world-scrapper-page {
+  min-height: 100svh;
+  padding: 24px;
+  color: #e4e9ef;
+  
+}
+
+.world-scrapper-page__header {
+  max-width: 1200px;
+  margin: 0 auto 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.world-scrapper-page__title {
+  margin: 0;
+  font-size: 32px;
+  line-height: 1.1;
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  color: #e4e9ef;
+}
+
+.world-scrapper-page__subtitle {
+  margin: 4px 0 0;
+  color: #e4e9ef;
+  font-size: 14px;
+}
+
+.socket-status {
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  border: 1px solid transparent;
+  text-transform: uppercase;
+}
+
+.socket-status--connecting {
+  background: #fffbeb;
+  color: #92400e;
+  border-color: #fcd34d;
+}
+
+.socket-status--connected {
+  background: #ecfdf3;
+  color: #166534;
+  border-color: #4ade80;
+}
+
+.socket-status--disconnected {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border-color: #93c5fd;
+}
+
+.socket-status--error {
+  background: #fef2f2;
+  color: #b91c1c;
+  border-color: #fca5a5;
+}
+
+.world-scrapper-page__cards {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.world-scrapper-card {
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid #d6dee6;
+  border-radius: 14px;
+  padding: 12px 14px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+  backdrop-filter: blur(4px);
+}
+
+.world-scrapper-card__key {
+  margin: 0 0 4px;
+  font-size: 12px;
+  color: #486581;
+  text-transform: lowercase;
+  word-break: break-word;
+}
+
+.world-scrapper-card__value {
+  margin: 0;
+  font-family: 'Consolas', 'Courier New', monospace;
+  color: #102a43;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.world-scrapper-page__error {
+  max-width: 1200px;
+  margin: 0 auto 16px;
+  border: 1px solid #fecaca;
+  background: #fff1f2;
+  border-radius: 12px;
+  padding: 12px 14px;
+  color: #7f1d1d;
+}
+
+.world-scrapper-page__error p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.world-scrapper-page__meta {
+  max-width: 1200px;
+  margin: 0 auto 16px;
+  font-size: 13px;
+  color: #486581;
+}
+
+@media (max-width: 800px) {
+  .world-scrapper-page {
+    padding: 16px;
+  }
+
+  .world-scrapper-page__cards {
+    grid-template-columns: 1fr;
+  }
+
+  .world-scrapper-page__title {
+    font-size: 24px;
+  }
+}
